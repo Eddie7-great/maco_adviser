@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T07:53:40.548Z",
+  "generatedAt": "2026-12-07T08:40:31.480Z",
   "source": "KCIF",
   "listUrl": "https://www.kcif.or.kr/annual/monthlyList",
   "reports": [
@@ -8,7 +8,7 @@
       "label": "국제금융 INSIGHT",
       "title": "[26.11월] 국제금융 INSIGHT",
       "date": "2026.11.17",
-      "views": "930",
+      "views": "948",
       "attachment": "국제금융 인사이트 `26.11월호.pdf",
       "url": "https://www.kcif.or.kr/annual/reportView?rpt_no=37721&mn=001004&pe=004001&skey=&sval=&pg=1&pp=10",
       "source": "KCIF",
@@ -26,21 +26,20 @@
     {
       "kind": "riskWatch",
       "label": "글로벌 리스크 워치",
-      "title": "[26.11월] 글로벌 리스크 워치",
-      "date": "2026.11.05",
-      "views": "913",
-      "attachment": "GRW2611.pdf",
-      "url": "https://www.kcif.or.kr/annual/reportView?rpt_no=37681&mn=001004&pe=004008&skey=&sval=&pg=1&pp=10",
+      "title": "[26.12월] 글로벌 리스크 워치",
+      "date": "2026.12.07",
+      "views": "76",
+      "attachment": "GRW2612.pdf",
+      "url": "https://www.kcif.or.kr/annual/reportView?rpt_no=37775&mn=001004&pe=004008&skey=&sval=&pg=1&pp=10",
       "source": "KCIF",
       "focus": [
         "글로벌 금리: 선진국 장기금리 고수준은 주식 밸류에이션과 장기채 가격에 동시에 부담을 줄 수 있습니다.",
-        "유가·물가: 중동 리스크와 원유 가격 충격은 물가 재가속과 성장 둔화가 겹치는 시나리오를 키웁니다.",
         "위험자산: AI·반도체 기대가 높은 구간에서는 실적 확인 전 밸류에이션 과열 여부를 함께 봅니다."
       ],
       "implication": "KCIF의 리스크 워치는 FRED 지표가 포착하지 못하는 지정학, 유가, 글로벌 금리, 신용 이벤트를 보완합니다.",
-      "previewUrl": "https://www.kcif.or.kr/flexer/view.jsp?SDir=DvQPLoKPO93Va9W2e8sTLrc3f3zxnXohJEoCBks2iIs%3D&SName=an4aCcF884ot%2BXwfuLoN17UOddrL3sR8aOwq98o2cD%2BbPG64NoihIYsPq4FyorQl&ftype=pdf&FileName=GRW2611.pdf",
+      "previewUrl": "https://www.kcif.or.kr/flexer/view.jsp?SDir=v9TQjVdMLUsJ%2Bde6oWiZ8qLyDY7D%2BJ1oSKpE99Ix7eE%3D&SName=LswHBorA3TYWc4fmWfdA7mi2TzckRaIsC5cBMg5JFAj4UEUaH%2BTfI69H65zCvwUb&ftype=pdf&FileName=GRW2612.pdf",
       "summarySource": "PDF 미리보기 전문",
-      "pdfTextLength": 2059
+      "pdfTextLength": 2075
     }
   ],
   "advice": [
