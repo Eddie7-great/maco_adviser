@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T23:13:19.703Z",
+  "generatedAt": "2026-12-11T15:28:01.995Z",
   "source": "FRED",
   "successCount": 15,
   "failed": [],
@@ -474,10 +474,6 @@
       "note": "신용 스프레드 급등은 위험자산 회피와 경기 스트레스를 뜻합니다.",
       "observations": [
         {
-          "date": "2026-12-03",
-          "value": 3.48
-        },
-        {
           "date": "2026-12-04",
           "value": 3.55
         },
@@ -492,10 +488,14 @@
         {
           "date": "2026-12-09",
           "value": 3.65
+        },
+        {
+          "date": "2026-12-10",
+          "value": 3.76
         }
       ],
-      "latestDate": "2026-12-09",
-      "latestValue": 3.65,
+      "latestDate": "2026-12-10",
+      "latestValue": 3.76,
       "fresh": true,
       "error": null
     }
