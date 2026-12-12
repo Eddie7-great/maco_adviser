@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T15:30:43.722Z",
+  "generatedAt": "2026-12-12T09:50:57.823Z",
   "source": "Federal Reserve",
   "feedUrl": "https://www.federalreserve.gov/feeds/speeches.xml",
   "speeches": [
@@ -97,6 +97,29 @@
       "readError": null
     },
     {
+      "speaker": "Barr",
+      "speakerFullName": "Michael S. Barr",
+      "title": "Some Potential Financial Stability Implications of Artificial Intelligence",
+      "rawTitle": "Barr, Some Potential Financial Stability Implications of Artificial Intelligence",
+      "url": "https://www.federalreserve.gov/newsevents/speech/barr20261116a.htm",
+      "description": "Speech At the Seventh Annual Association for Computing Machinery International Conference on Artificial Intelligence in Finance, Milan, Italy",
+      "publishedAt": "2026-11-16T10:00:00.000Z",
+      "date": "2026-11-16",
+      "source": "Federal Reserve",
+      "venue": "the Seventh Annual Association for Computing Machinery International Conference on Artificial Intelligence in Finance, Milan, Italy",
+      "themes": [
+        "신용·은행",
+        "AI·생산성"
+      ],
+      "stance": "구조 성장",
+      "marketImpact": "소형주·금융주·하이일드 채권의 자금조달 여건 확인",
+      "summary": "AI와 생산성, 금융시스템 변화를 함께 짚은 발언입니다. 반도체·소프트웨어 성장성은 우호적이나 밸류에이션 과열은 별도 점검이 필요합니다.",
+      "watch": "하이일드 OAS와 은행 대출태도, AI 투자 사이클과 생산성 지표",
+      "relevanceScore": 9,
+      "sourceUrl": "https://www.federalreserve.gov/newsevents/speech/barr20261116a.htm",
+      "readError": null
+    },
+    {
       "speaker": "Bowman",
       "speakerFullName": "Michelle W. Bowman",
       "title": "The U.S. Economy and Considerations for Monetary Policy",
@@ -118,29 +141,6 @@
       "watch": "CPI·PCE와 10년물 금리, 하이일드 OAS와 은행 대출태도, 소매판매·고용·소기업 신용",
       "relevanceScore": 13,
       "sourceUrl": "https://www.federalreserve.gov/newsevents/speech/bowman20261110a.htm",
-      "readError": null
-    },
-    {
-      "speaker": "Waller",
-      "speakerFullName": "Christopher J. Waller",
-      "title": "The Economic Outlook and Some Thoughts on Labor Market Dynamism",
-      "rawTitle": "Waller, The Economic Outlook and Some Thoughts on Labor Market Dynamism",
-      "url": "https://www.federalreserve.gov/newsevents/speech/waller20261110a.htm",
-      "description": "Speech At the Bank of England Watchers Conference King’s Business School and Money, Macro and Finance Society, London, United Kingdom",
-      "publishedAt": "2026-11-10T09:00:00.000Z",
-      "date": "2026-11-10",
-      "source": "Federal Reserve",
-      "venue": "the Bank of England Watchers Conference King’s Business School and Money, Macro and Finance Society, London, United Kingdom",
-      "themes": [
-        "금리·통화정책",
-        "신용·은행"
-      ],
-      "stance": "신용 여건 점검",
-      "marketImpact": "금리 민감 성장주·장기채·리츠의 할인율을 재점검",
-      "summary": "정책금리, 물가, 고용 균형에 관한 발언입니다. 성장주 밸류에이션과 장기채·리츠 같은 금리 민감 자산의 방향성 판단에 직접적입니다.",
-      "watch": "CPI·PCE와 10년물 금리, 하이일드 OAS와 은행 대출태도",
-      "relevanceScore": 10,
-      "sourceUrl": "https://www.federalreserve.gov/newsevents/speech/waller20261110a.htm",
       "readError": null
     }
   ],
